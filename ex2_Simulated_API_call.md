@@ -61,4 +61,4 @@ Return ONLY valid JSON using the schema provided.
 }
 
 ### Comparing output
-> Unstructured prompts produce human-friendly but inconsistent text that is difficult for machines to parse. Structured JSON prompts enforce a fixed schema, making the output predictable, machine-readable, and reliable across different inputs. Therefore, structured prompting is preferred for APIs, automation, and data processing because it maintains valid, consistent formatting.
+> Unstructured prompts produce human-friendly but inconsistent text that is difficult for machines to parse. Structured JSON prompts enforce a fixed schema, making the output predictable, machine-readable, and reliable across different inputs. Therefore, structured prompting is preferred for APIs, automation, and data processing because it maintains valid, consistent formatting. The fields for the various prompts are the same but the inputs are tailored to the cities provided.
